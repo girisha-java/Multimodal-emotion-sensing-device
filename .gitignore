@@ -1,0 +1,6 @@
+opencv-python
+numpy
+tflite-runtime
+adafruit-circuitpython-ads1x15
+adafruit-blinka
+smbus2
